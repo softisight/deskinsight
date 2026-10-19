@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A problem that involves private data
+    url: https://www.softisight.com/contact.html
+    about: Write to us by e-mail instead of opening a public issue.
+  - name: Using DeskInsight in a company
+    url: https://www.softisight.com/business.html
+    about: Business License, features built for your team, installation.

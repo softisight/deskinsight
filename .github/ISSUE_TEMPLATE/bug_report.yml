@@ -1,0 +1,83 @@
+name: Bug report
+description: Something does not work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+        **Do not paste private data**: no rows from your database, no passwords, no API keys. Table and column names are usually enough.
+  - type: input
+    id: version
+    attributes:
+      label: DeskInsight version
+      description: Help > About.
+      placeholder: "e.g. 1.0.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: System
+      options:
+        - Windows 10
+        - Windows 11
+        - macOS (Apple Silicon)
+        - Ubuntu / Debian
+        - Fedora / RHEL
+        - Other Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options:
+        - SQLite
+        - PostgreSQL
+        - MySQL
+        - MariaDB
+        - SQL Server
+        - Azure SQL
+        - Amazon Redshift
+        - Oracle
+        - Firebird
+        - Not related to a database
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: AI mode
+      options:
+        - Full local
+        - Hybrid
+        - Cloud
+        - Not related to the AI
+    validations:
+      required: true
+  - type: input
+    id: models
+    attributes:
+      label: Model server and model
+      placeholder: "e.g. Ollama 0.12 with qwen3.5:9b, or OpenRouter with google/gemini-3.8-flash"
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The steps that lead to the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Paste the error message if there is one (check it contains no private data).
+    validations:
+      required: true
