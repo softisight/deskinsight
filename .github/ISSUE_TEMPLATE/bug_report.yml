@@ -12,7 +12,7 @@ body:
     attributes:
       label: DeskInsight version
       description: Help > About.
-      placeholder: "e.g. 1.0.2"
+      placeholder: "e.g. 1.0.2.2187"
     validations:
       required: true
   - type: dropdown
@@ -60,7 +60,7 @@ body:
     id: models
     attributes:
       label: Model server and model
-      placeholder: "e.g. Ollama 0.12 with qwen3.5:9b, or OpenRouter with google/gemini-3.8-flash"
+      placeholder: "e.g. Ollama 0.40 with gemma4:12b, or OpenRouter with google/gemini-3.8-flash"
   - type: textarea
     id: steps
     attributes:
