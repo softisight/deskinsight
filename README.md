@@ -6,6 +6,10 @@ DeskInsight is a desktop app for Windows, macOS and Linux. It reads the structur
 
 Website: https://www.softisight.com
 
+## Download
+
+Installers for Windows, macOS and Linux are attached to each [release](https://github.com/softisight/deskinsight/releases) and are also on the website: https://www.softisight.com/#download. On Ubuntu, Debian and Fedora you can install from our signed repositories instead, and receive updates with the rest of the system.
+
 ## What this repository is for
 
 - **Issues**: bug reports and feature ideas.
